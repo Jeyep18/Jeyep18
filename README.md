@@ -5,7 +5,7 @@
 <!-- profile-badges:start -->
 
 <p align="center">
-  <a href="https://github.com/Jeyep18?tab=followers"><img src="assets/follow.svg" height="30" alt="Follow · 6 GitHub followers"></a>
+  <a href="https://github.com/Jeyep18?tab=followers"><img src="assets/follow.svg" height="30" alt="Follow · 7 GitHub followers"></a>
   <a href="https://github.com/Jeyep18?tab=repositories&amp;sort=stargazers"><img src="assets/stars.svg" height="30" alt="1 star earned on public non-fork repositories"></a>
   <img src="https://komarev.com/ghpvc/?username=Jeyep18&amp;color=6d3fc0&amp;style=for-the-badge&amp;label=Profile%20views" height="30" alt="Profile views via Komarev, based on badge requests">
 </p>
@@ -18,17 +18,17 @@
 
 ### Contribution graph
 
-![Daily GitHub contributions for 31 complete days through 2026-12-07 (UTC). Counts in the breakdown below.](assets/activity.svg)
+![Daily GitHub contributions for 31 complete days through 2026-12-08 (UTC). Counts in the breakdown below.](assets/activity.svg)
 
 ### Streak activity
 
-![GitHub contribution streaks. Total: 96 contributions. Current: 0 days. Longest: 5 days.](assets/streak.svg)
+![GitHub contribution streaks. Total: 102 contributions. Current: 1 day. Longest: 5 days.](assets/streak.svg)
 
 <details>
 <summary>Daily counts and language breakdown</summary>
 
-- **Daily contributions (UTC)** · Nov 7 (0), Nov 8 (0), Nov 9 (4), Nov 10 (1), Nov 11 (0), Nov 12 (0), Nov 13 (0), Nov 14 (0), Nov 15 (2), Nov 16 (1), Nov 17 (0), Nov 18 (2), Nov 19 (0), Nov 20 (0), Nov 21 (6), Nov 22 (4), Nov 23 (0), Nov 24 (0), Nov 25 (0), Nov 26 (1), Nov 27 (1), Nov 28 (0), Nov 29 (0), Nov 30 (0), Dec 1 (0), Dec 2 (0), Dec 3 (0), Dec 4 (0), Dec 5 (0), Dec 6 (0), Dec 7 (0)
-- **Streak activity** · 96 contributions since joining GitHub. Current streak: 0 days. Longest streak: 5 days.
+- **Daily contributions (UTC)** · Nov 8 (0), Nov 9 (4), Nov 10 (1), Nov 11 (0), Nov 12 (0), Nov 13 (0), Nov 14 (0), Nov 15 (2), Nov 16 (1), Nov 17 (0), Nov 18 (2), Nov 19 (0), Nov 20 (0), Nov 21 (6), Nov 22 (4), Nov 23 (0), Nov 24 (0), Nov 25 (0), Nov 26 (1), Nov 27 (1), Nov 28 (0), Nov 29 (0), Nov 30 (0), Dec 1 (0), Dec 2 (0), Dec 3 (0), Dec 4 (0), Dec 5 (0), Dec 6 (0), Dec 7 (0), Dec 8 (0)
+- **Streak activity** · 102 contributions since joining GitHub. Current streak: 1 day. Longest streak: 5 days.
 - **Language shares** · TypeScript (57.8%), JavaScript (21.1%), Python (8.4%), CSS (6.8%), PLpgSQL (4.8%), Other languages (1.1%)
 
 [Live contribution calendar](https://github.com/Jeyep18)
