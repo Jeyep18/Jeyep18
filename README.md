@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/wordmark.svg" alt="John Francis"></p>
 <p align="center"><strong>@Jeyep18</strong> · CS student in the Philippines</p>
-<p align="center"><a href="https://johnfrancisespiritu.vercel.app/">Portfolio</a> · <a href="mailto:jfrancis.espiritu@gmail.com">Email</a></p>
+<p align="center"><a href="https://johnfrancisespiritu.vercel.app/">Portfolio</a> · <a href="mailto:jfrancis.espiritu@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/jfrancis-espiritu">LinkedIn</a></p>
 
 <!-- profile-badges:start -->
 
@@ -44,10 +44,11 @@ Profile views are proxied badge requests counted by Komarev.
 
 ## Featured projects
 
-- [**DeMolay Chapter Website**](https://nccdemolay.naga-demolay-120-b0d24c.workers.dev/) · Live chapter site for events and membership info. [Source](https://github.com/Jeyep18/demolay-website-portfolio)
+- [**Beadles++**](https://beadle-app.pages.dev/) · Phone-first class attendance app for university beadles (React, Supabase, Cloudflare Pages). [Case study](https://johnfrancisespiritu.vercel.app/beadles.html)
+- [**Bagyong Bahay**](https://jeyep.itch.io/bagyong-bahay) · Filipino typhoon-preparation 3D game in Godot, 1st Best Project at the ADNU Software Festival 2026. [Source](https://github.com/Jeyep18/software-eng-fest) · [Case study](https://johnfrancisespiritu.vercel.app/bagyong-bahay.html)
+- [**DeMolay Chapter Website**](https://nccdemolay.jeyep.workers.dev/) · Live chapter site for events and membership info. [Source](https://github.com/Jeyep18/demolay-website-portfolio)
+- [**TransitPH**](https://transit-ph.vercel.app/) · Team coursework app for Naga jeepney routes and fare estimates. [Source](https://github.com/Jeyep18/transit-ph)
 - [**CherIt**](https://github.com/Jeyep18/InnoLab-Hackathon-2026) · Hackathon prototype for sharing lesson packs. [Case study](https://johnfrancisespiritu.vercel.app/cherit.html)
-- [**Bagyong Bahay**](https://github.com/Jeyep18/software-eng-fest/tree/dev) · Godot storm-preparation game in development.
-- [**TransitPH**](https://github.com/Jeyep18/transit-ph) · Coursework app for finding routes and estimating fares.
 
 ## My tools
 
@@ -69,6 +70,6 @@ Profile views are proxied badge requests counted by Komarev.
 
 ## About
 
-I’m building stuff rn
+Third-year Computer Science student at Ateneo de Naga University, open to 2027 internships in frontend, full-stack and game development. I build React and TypeScript interfaces, full-stack apps on Supabase and Django, and 3D games in Godot and Blender, and I came to software through graphic design. I use AI coding assistants as tools: I make the design and architecture decisions, review every change and correct it before it ships.
 
 <!-- The daily workflow refreshes the marked blocks and analytics SVGs. Font licenses are in assets/fonts/. -->
