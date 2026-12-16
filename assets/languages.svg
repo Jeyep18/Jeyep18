@@ -14,27 +14,27 @@
   <g class="ink" font-family="system-ui, sans-serif" font-size="20">
     <text x="2" y="20">TypeScript</text>
     <rect class="track" x="218" y="9" width="165" height="7" rx="2"/>
-    <rect class="bar" x="218" y="9" width="95.3" height="7" rx="2"/>
-    <text class="muted" x="478" y="20" text-anchor="end">57.8%</text>
-    <text x="2" y="52">JavaScript</text>
+    <rect class="bar" x="218" y="9" width="108.4" height="7" rx="2"/>
+    <text class="muted" x="478" y="20" text-anchor="end">65.7%</text>
+    <text x="2" y="52">PLpgSQL</text>
     <rect class="track" x="218" y="41" width="165" height="7" rx="2"/>
-    <rect class="bar" x="218" y="41" width="34.9" height="7" rx="2"/>
-    <text class="muted" x="478" y="52" text-anchor="end">21.1%</text>
-    <text x="2" y="84">Python</text>
+    <rect class="bar" x="218" y="41" width="21.5" height="7" rx="2"/>
+    <text class="muted" x="478" y="52" text-anchor="end">13.1%</text>
+    <text x="2" y="84">JavaScript</text>
     <rect class="track" x="218" y="73" width="165" height="7" rx="2"/>
-    <rect class="bar" x="218" y="73" width="13.9" height="7" rx="2"/>
-    <text class="muted" x="478" y="84" text-anchor="end">8.4%</text>
+    <rect class="bar" x="218" y="73" width="20.5" height="7" rx="2"/>
+    <text class="muted" x="478" y="84" text-anchor="end">12.4%</text>
     <text x="2" y="116">CSS</text>
     <rect class="track" x="218" y="105" width="165" height="7" rx="2"/>
-    <rect class="bar" x="218" y="105" width="11.2" height="7" rx="2"/>
-    <text class="muted" x="478" y="116" text-anchor="end">6.8%</text>
-    <text x="2" y="148">PLpgSQL</text>
+    <rect class="bar" x="218" y="105" width="7.1" height="7" rx="2"/>
+    <text class="muted" x="478" y="116" text-anchor="end">4.3%</text>
+    <text x="2" y="148">Python</text>
     <rect class="track" x="218" y="137" width="165" height="7" rx="2"/>
-    <rect class="bar" x="218" y="137" width="7.9" height="7" rx="2"/>
-    <text class="muted" x="478" y="148" text-anchor="end">4.8%</text>
+    <rect class="bar" x="218" y="137" width="6.4" height="7" rx="2"/>
+    <text class="muted" x="478" y="148" text-anchor="end">3.9%</text>
     <text x="2" y="180">Other languages</text>
     <rect class="track" x="218" y="169" width="165" height="7" rx="2"/>
-    <rect class="bar" x="218" y="169" width="1.8" height="7" rx="2"/>
-    <text class="muted" x="478" y="180" text-anchor="end">1.1%</text>
+    <rect class="bar" x="218" y="169" width="1.0" height="7" rx="2"/>
+    <text class="muted" x="478" y="180" text-anchor="end">0.6%</text>
   </g>
 </svg>
