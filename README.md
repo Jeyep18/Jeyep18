@@ -46,7 +46,7 @@ Profile views are proxied badge requests counted by Komarev.
 
 - [**Beadles++**](https://beadle-app.pages.dev/) · Phone-first class attendance app for university beadles (React, Supabase, Cloudflare Pages). [Case study](https://johnfrancisespiritu.vercel.app/beadles.html)
 - [**Bagyong Bahay**](https://jeyep.itch.io/bagyong-bahay) · Filipino typhoon-preparation 3D game in Godot, 1st Best Project at the ADNU Software Festival 2026. [Source](https://github.com/Jeyep18/software-eng-fest) · [Case study](https://johnfrancisespiritu.vercel.app/bagyong-bahay.html)
-- [**DeMolay Chapter Website**](https://nccdemolay.jeyep.workers.dev/) · Live chapter site for events and membership info. [Source](https://github.com/Jeyep18/demolay-website-portfolio)
+- [**DeMolay Chapter Website**](https://nccdemolay.jeyep.workers.dev/) · Live chapter site for events and membership info. [Source](https://github.com/Jeyep18/demolay-web)
 - [**TransitPH**](https://transit-ph.vercel.app/) · Team coursework app for Naga jeepney routes and fare estimates. [Source](https://github.com/Jeyep18/transit-ph)
 - [**CherIt**](https://github.com/Jeyep18/InnoLab-Hackathon-2026) · Hackathon prototype for sharing lesson packs. [Case study](https://johnfrancisespiritu.vercel.app/cherit.html)
 
