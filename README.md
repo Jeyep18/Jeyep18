@@ -47,7 +47,7 @@ Profile views are proxied badge requests counted by Komarev.
 - [**Beadles++**](https://beadle-app.pages.dev/) · Phone-first class attendance app for university beadles (React, Supabase, Cloudflare Pages). [Case study](https://johnfrancisespiritu.vercel.app/beadles.html)
 - [**Bagyong Bahay**](https://jeyep.itch.io/bagyong-bahay) · Filipino typhoon-preparation 3D game in Godot, 1st Best Project at the ADNU Software Festival 2026. [Source](https://github.com/Jeyep18/software-eng-fest) · [Case study](https://johnfrancisespiritu.vercel.app/bagyong-bahay.html)
 - [**DeMolay Chapter Website**](https://nccdemolay.jeyep.workers.dev/) · Live chapter site for events and membership info. [Source](https://github.com/Jeyep18/demolay-web)
-- [**TransitPH**](https://transit-ph.vercel.app/) · Team coursework app for Naga jeepney routes and fare estimates. [Source](https://github.com/Jeyep18/transit-ph)
+- [**init-prompt**](https://github.com/Jeyep18/init-prompt) · MIT-licensed agent skill for Claude Code and Codex that turns rough ideas into project initialization prompts with clarifying questions, architecture plans and Mermaid diagrams.
 - [**CherIt**](https://github.com/Jeyep18/InnoLab-Hackathon-2026) · Hackathon prototype for sharing lesson packs. [Case study](https://johnfrancisespiritu.vercel.app/cherit.html)
 
 ## My tools
@@ -58,7 +58,7 @@ Profile views are proxied badge requests counted by Komarev.
 
 ### Frameworks and libraries
 
-![React, TanStack Start, Next.js, Django REST Framework](assets/tools/frameworks.svg)
+![React, TanStack Start, Next.js](assets/tools/frameworks.svg)
 
 ### Data and hosting
 
@@ -70,6 +70,6 @@ Profile views are proxied badge requests counted by Komarev.
 
 ## About
 
-Third-year Computer Science student at Ateneo de Naga University, open to 2027 internships in frontend, full-stack and game development. I build React and TypeScript interfaces, full-stack apps on Supabase and Django, and 3D games in Godot and Blender, and I came to software through graphic design. I use AI coding assistants as tools: I make the design and architecture decisions, review every change and correct it before it ships.
+Third-year Computer Science student at Ateneo de Naga University, open to 2027 internships in frontend, full-stack and game development. I build React and TypeScript interfaces, full-stack apps on Supabase, and 3D games in Godot and Blender, and I came to software through graphic design. I use AI coding assistants as tools: I make the design and architecture decisions, review every change and correct it before it ships.
 
 <!-- The daily workflow refreshes the marked blocks and analytics SVGs. Font licenses are in assets/fonts/. -->
