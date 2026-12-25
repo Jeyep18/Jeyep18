@@ -45,7 +45,7 @@ Profile views are proxied badge requests counted by Komarev.
 ## Featured projects
 
 - **Beadles++** · Phone-first class attendance app for university beadles (React, Supabase, Cloudflare Pages). [Demo](https://beadle-app.pages.dev/demo) · [Source](https://github.com/Jeyep18/Beadles-Website) · [Case study](https://johnfrancisespiritu.vercel.app/beadles)
-- [**Bagyong Bahay**](https://jeyep.itch.io/bagyong-bahay) · Filipino typhoon-preparation 3D game in Godot, 1st Best Project at the ADNU Software Festival 2026. [Source](https://github.com/Jeyep18/software-eng-fest) · [Case study](https://johnfrancisespiritu.vercel.app/bagyong-bahay)
+- [**Bagyong Bahay**](https://johnfrancisespiritu.vercel.app/bagyong-bahay) · Filipino typhoon-preparation 3D game in Godot, 1st Best Project at the ADNU Software Festival 2026.
 - **Paddlepost** · Court-booking app with a fictional venue, where PostgreSQL blocks double bookings; the demo runs the real database schema in your browser. [Demo](https://paddlepost.pages.dev) · [Source](https://github.com/Jeyep18/paddlepost) · [Case study](https://johnfrancisespiritu.vercel.app/paddlepost)
 - **Naga Traffic Sandbox** · 3D browser traffic simulation on Naga City’s OpenStreetMap roads (React, TypeScript, three.js, Python), with trained traffic lights tested against simpler rules. Simulated traffic, not a forecast. [Demo](https://naga-traffic-sandbox.jeyep.workers.dev) · [Case study](https://johnfrancisespiritu.vercel.app/naga-traffic)
 - [**DeMolay Chapter Website**](https://nccdemolay.jeyep.workers.dev/) · Live chapter site for events and membership info. [Source](https://github.com/Jeyep18/demolay-web)
