@@ -5,8 +5,8 @@
 <!-- profile-badges:start -->
 
 <p align="center">
-  <a href="https://github.com/Jeyep18?tab=followers"><img src="assets/follow.svg" height="30" alt="Follow · 8 GitHub followers"></a>
-  <a href="https://github.com/Jeyep18?tab=repositories&amp;sort=stargazers"><img src="assets/stars.svg" height="30" alt="1 star earned on public non-fork repositories"></a>
+  <a href="https://github.com/Jeyep18?tab=followers"><img src="assets/follow.svg" height="30" alt="Follow · 7 GitHub followers"></a>
+  <a href="https://github.com/Jeyep18?tab=repositories&amp;sort=stargazers"><img src="assets/stars.svg" height="30" alt="0 stars earned on public non-fork repositories"></a>
   <img src="https://komarev.com/ghpvc/?username=Jeyep18&amp;color=6d3fc0&amp;style=for-the-badge&amp;label=Profile%20views" height="30" alt="Profile views via Komarev, based on badge requests">
 </p>
 
@@ -18,18 +18,18 @@
 
 ### Contribution graph
 
-![Daily GitHub contributions for 31 complete days through 2026-12-24 (UTC). Counts in the breakdown below.](assets/activity.svg)
+![Daily GitHub contributions for 31 complete days through 2026-12-25 (UTC). Counts in the breakdown below.](assets/activity.svg)
 
 ### Streak activity
 
-![GitHub contribution streaks. Total: 247 contributions. Current: 3 days. Longest: 5 days.](assets/streak.svg)
+![GitHub contribution streaks. Total: 271 contributions. Current: 7 days. Longest: 7 days.](assets/streak.svg)
 
 <details>
 <summary>Daily counts and language breakdown</summary>
 
-- **Daily contributions (UTC)** · Nov 24 (0), Nov 25 (0), Nov 26 (4), Nov 27 (17), Nov 28 (2), Nov 29 (1), Nov 30 (0), Dec 1 (0), Dec 2 (6), Dec 3 (0), Dec 4 (0), Dec 5 (0), Dec 6 (1), Dec 7 (0), Dec 8 (0), Dec 9 (3), Dec 10 (0), Dec 11 (0), Dec 12 (3), Dec 13 (0), Dec 14 (0), Dec 15 (23), Dec 16 (15), Dec 17 (1), Dec 18 (0), Dec 19 (0), Dec 20 (4), Dec 21 (0), Dec 22 (32), Dec 23 (23), Dec 24 (28)
-- **Streak activity** · 247 contributions since joining GitHub. Current streak: 3 days. Longest streak: 5 days.
-- **Language shares** · TypeScript (69.5%), PLpgSQL (14.6%), JavaScript (11.0%), CSS (3.8%), HTML (0.7%), Other languages (0.4%)
+- **Daily contributions (UTC)** · Nov 25 (0), Nov 26 (4), Nov 27 (17), Nov 28 (2), Nov 29 (1), Nov 30 (0), Dec 1 (0), Dec 2 (6), Dec 3 (0), Dec 4 (0), Dec 5 (0), Dec 6 (1), Dec 7 (0), Dec 8 (0), Dec 9 (2), Dec 10 (2), Dec 11 (0), Dec 12 (3), Dec 13 (0), Dec 14 (0), Dec 15 (23), Dec 16 (15), Dec 17 (1), Dec 18 (0), Dec 19 (0), Dec 20 (4), Dec 21 (6), Dec 22 (35), Dec 23 (28), Dec 24 (36), Dec 25 (1)
+- **Streak activity** · 271 contributions since joining GitHub. Current streak: 7 days. Longest streak: 7 days.
+- **Language shares** · TypeScript (72.6%), PLpgSQL (11.9%), JavaScript (9.2%), CSS (3.2%), Python (2.5%), Other languages (0.6%)
 
 [Live contribution calendar](https://github.com/Jeyep18)
 
