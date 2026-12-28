@@ -24,49 +24,49 @@
     <path class="grid" d="M58 23.0H688" stroke-dasharray="2 4"/>
     <text class="muted mono" x="50" y="29" text-anchor="end" font-size="21">36</text>
     <path class="grid" d="M58 23V182" stroke-dasharray="2 4"/>
-    <text class="muted mono" x="58" y="209" text-anchor="middle" font-size="20">Nov 26</text>
+    <text class="muted mono" x="58" y="209" text-anchor="middle" font-size="20">Nov 27</text>
     <path class="grid" d="M184 23V182" stroke-dasharray="2 4"/>
-    <text class="muted mono" x="184" y="209" text-anchor="middle" font-size="20">Dec 2</text>
+    <text class="muted mono" x="184" y="209" text-anchor="middle" font-size="20">Dec 3</text>
     <path class="grid" d="M310 23V182" stroke-dasharray="2 4"/>
-    <text class="muted mono" x="310" y="209" text-anchor="middle" font-size="20">Dec 8</text>
+    <text class="muted mono" x="310" y="209" text-anchor="middle" font-size="20">Dec 9</text>
     <path class="grid" d="M436 23V182" stroke-dasharray="2 4"/>
-    <text class="muted mono" x="436" y="209" text-anchor="middle" font-size="20">Dec 14</text>
+    <text class="muted mono" x="436" y="209" text-anchor="middle" font-size="20">Dec 15</text>
     <path class="grid" d="M562 23V182" stroke-dasharray="2 4"/>
-    <text class="muted mono" x="562" y="209" text-anchor="middle" font-size="20">Dec 20</text>
+    <text class="muted mono" x="562" y="209" text-anchor="middle" font-size="20">Dec 21</text>
     <path class="grid" d="M688 23V182" stroke-dasharray="2 4"/>
-    <text class="muted mono" x="674" y="209" text-anchor="middle" font-size="20">Dec 26</text>
-    <path class="trend" d="M58 164.3 C68.5 164.3 68.5 106.9 79 106.9 C89.5 106.9 89.5 173.2 100 173.2 C110.5 173.2 110.5 177.6 121 177.6 C131.5 177.6 131.5 182.0 142 182.0 C152.5 182.0 152.5 182.0 163 182.0 C173.5 182.0 173.5 155.5 184 155.5 C194.5 155.5 194.5 182.0 205 182.0 C215.5 182.0 215.5 182.0 226 182.0 C236.5 182.0 236.5 182.0 247 182.0 C257.5 182.0 257.5 177.6 268 177.6 C278.5 177.6 278.5 182.0 289 182.0 C299.5 182.0 299.5 182.0 310 182.0 C320.5 182.0 320.5 173.2 331 173.2 C341.5 173.2 341.5 173.2 352 173.2 C362.5 173.2 362.5 182.0 373 182.0 C383.5 182.0 383.5 168.8 394 168.8 C404.5 168.8 404.5 182.0 415 182.0 C425.5 182.0 425.5 182.0 436 182.0 C446.5 182.0 446.5 80.4 457 80.4 C467.5 80.4 467.5 115.8 478 115.8 C488.5 115.8 488.5 177.6 499 177.6 C509.5 177.6 509.5 182.0 520 182.0 C530.5 182.0 530.5 182.0 541 182.0 C551.5 182.0 551.5 164.3 562 164.3 C572.5 164.3 572.5 155.5 583 155.5 C593.5 155.5 593.5 27.4 604 27.4 C614.5 27.4 614.5 58.3 625 58.3 C635.5 58.3 635.5 23.0 646 23.0 C656.5 23.0 656.5 177.6 667 177.6 C677.5 177.6 677.5 49.5 688 49.5" stroke-width="3" stroke-linecap="round"/>
-    <circle class="point" cx="58" cy="164.3" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="79" cy="106.9" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="100" cy="173.2" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="121" cy="177.6" r="3.6" stroke-width="1.8"/>
+    <text class="muted mono" x="674" y="209" text-anchor="middle" font-size="20">Dec 27</text>
+    <path class="trend" d="M58 106.9 C68.5 106.9 68.5 173.2 79 173.2 C89.5 173.2 89.5 177.6 100 177.6 C110.5 177.6 110.5 182.0 121 182.0 C131.5 182.0 131.5 182.0 142 182.0 C152.5 182.0 152.5 155.5 163 155.5 C173.5 155.5 173.5 182.0 184 182.0 C194.5 182.0 194.5 182.0 205 182.0 C215.5 182.0 215.5 182.0 226 182.0 C236.5 182.0 236.5 177.6 247 177.6 C257.5 177.6 257.5 182.0 268 182.0 C278.5 182.0 278.5 182.0 289 182.0 C299.5 182.0 299.5 173.2 310 173.2 C320.5 173.2 320.5 173.2 331 173.2 C341.5 173.2 341.5 182.0 352 182.0 C362.5 182.0 362.5 168.8 373 168.8 C383.5 168.8 383.5 182.0 394 182.0 C404.5 182.0 404.5 182.0 415 182.0 C425.5 182.0 425.5 80.4 436 80.4 C446.5 80.4 446.5 115.8 457 115.8 C467.5 115.8 467.5 177.6 478 177.6 C488.5 177.6 488.5 182.0 499 182.0 C509.5 182.0 509.5 182.0 520 182.0 C530.5 182.0 530.5 164.3 541 164.3 C551.5 164.3 551.5 155.5 562 155.5 C572.5 155.5 572.5 27.4 583 27.4 C593.5 27.4 593.5 58.3 604 58.3 C614.5 58.3 614.5 23.0 625 23.0 C635.5 23.0 635.5 177.6 646 177.6 C656.5 177.6 656.5 49.5 667 49.5 C677.5 49.5 677.5 168.8 688 168.8" stroke-width="3" stroke-linecap="round"/>
+    <circle class="point" cx="58" cy="106.9" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="79" cy="173.2" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="100" cy="177.6" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="121" cy="182.0" r="3.6" stroke-width="1.8"/>
     <circle class="point" cx="142" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="163" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="184" cy="155.5" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="163" cy="155.5" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="184" cy="182.0" r="3.6" stroke-width="1.8"/>
     <circle class="point" cx="205" cy="182.0" r="3.6" stroke-width="1.8"/>
     <circle class="point" cx="226" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="247" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="268" cy="177.6" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="247" cy="177.6" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="268" cy="182.0" r="3.6" stroke-width="1.8"/>
     <circle class="point" cx="289" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="310" cy="182.0" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="310" cy="173.2" r="3.6" stroke-width="1.8"/>
     <circle class="point" cx="331" cy="173.2" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="352" cy="173.2" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="373" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="394" cy="168.8" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="352" cy="182.0" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="373" cy="168.8" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="394" cy="182.0" r="3.6" stroke-width="1.8"/>
     <circle class="point" cx="415" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="436" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="457" cy="80.4" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="478" cy="115.8" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="499" cy="177.6" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="436" cy="80.4" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="457" cy="115.8" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="478" cy="177.6" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="499" cy="182.0" r="3.6" stroke-width="1.8"/>
     <circle class="point" cx="520" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="541" cy="182.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="562" cy="164.3" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="583" cy="155.5" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="604" cy="27.4" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="625" cy="58.3" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="646" cy="23.0" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="667" cy="177.6" r="3.6" stroke-width="1.8"/>
-    <circle class="point" cx="688" cy="49.5" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="541" cy="164.3" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="562" cy="155.5" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="583" cy="27.4" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="604" cy="58.3" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="625" cy="23.0" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="646" cy="177.6" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="667" cy="49.5" r="3.6" stroke-width="1.8"/>
+    <circle class="point" cx="688" cy="168.8" r="3.6" stroke-width="1.8"/>
     <text class="muted" x="16" y="102" transform="rotate(-90 16 102)" text-anchor="middle" font-size="20">Contributions</text>
     <text class="muted" x="373" y="232" text-anchor="middle" font-size="19">Date (UTC)</text>
   </g>
