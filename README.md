@@ -18,7 +18,7 @@
 
 ### Contribution graph
 
-![Daily GitHub contributions for 31 complete days through 2026-12-28 (UTC). Counts in the breakdown below.](assets/activity.svg)
+![Daily GitHub contributions for 31 complete days through 2026-12-29 (UTC). Counts in the breakdown below.](assets/activity.svg)
 
 ### Streak activity
 
@@ -27,7 +27,7 @@
 <details>
 <summary>Daily counts and language breakdown</summary>
 
-- **Daily contributions (UTC)** · Nov 28 (2), Nov 29 (1), Nov 30 (0), Dec 1 (0), Dec 2 (6), Dec 3 (0), Dec 4 (0), Dec 5 (0), Dec 6 (1), Dec 7 (0), Dec 8 (0), Dec 9 (2), Dec 10 (2), Dec 11 (0), Dec 12 (3), Dec 13 (0), Dec 14 (0), Dec 15 (23), Dec 16 (15), Dec 17 (1), Dec 18 (0), Dec 19 (0), Dec 20 (4), Dec 21 (6), Dec 22 (35), Dec 23 (28), Dec 24 (36), Dec 25 (1), Dec 26 (30), Dec 27 (3), Dec 28 (0)
+- **Daily contributions (UTC)** · Nov 29 (1), Nov 30 (0), Dec 1 (0), Dec 2 (6), Dec 3 (0), Dec 4 (0), Dec 5 (0), Dec 6 (1), Dec 7 (0), Dec 8 (0), Dec 9 (2), Dec 10 (2), Dec 11 (0), Dec 12 (3), Dec 13 (0), Dec 14 (0), Dec 15 (23), Dec 16 (15), Dec 17 (1), Dec 18 (0), Dec 19 (0), Dec 20 (4), Dec 21 (6), Dec 22 (35), Dec 23 (28), Dec 24 (36), Dec 25 (1), Dec 26 (30), Dec 27 (3), Dec 28 (0), Dec 29 (0)
 - **Streak activity** · 274 contributions since joining GitHub. Current streak: 0 days. Longest streak: 8 days.
 - **Language shares** · TypeScript (72.6%), PLpgSQL (11.9%), JavaScript (9.2%), CSS (3.2%), Python (2.5%), Other languages (0.6%)
 
