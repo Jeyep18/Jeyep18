@@ -18,18 +18,18 @@
 
 ### Contribution graph
 
-![Daily GitHub contributions for 31 complete days through 2026-12-30 (UTC). Counts in the breakdown below.](assets/activity.svg)
+![Daily GitHub contributions for 31 complete days through 2026-12-31 (UTC). Counts in the breakdown below.](assets/activity.svg)
 
 ### Streak activity
 
-![GitHub contribution streaks. Total: 359 contributions. Current: 1 day. Longest: 8 days.](assets/streak.svg)
+![GitHub contribution streaks. Total: 516 contributions. Current: 2 days. Longest: 8 days.](assets/streak.svg)
 
 <details>
 <summary>Daily counts and language breakdown</summary>
 
-- **Daily contributions (UTC)** · Nov 30 (0), Dec 1 (0), Dec 2 (6), Dec 3 (0), Dec 4 (0), Dec 5 (0), Dec 6 (1), Dec 7 (0), Dec 8 (0), Dec 9 (2), Dec 10 (2), Dec 11 (0), Dec 12 (3), Dec 13 (0), Dec 14 (0), Dec 15 (23), Dec 16 (15), Dec 17 (1), Dec 18 (0), Dec 19 (0), Dec 20 (4), Dec 21 (6), Dec 22 (35), Dec 23 (28), Dec 24 (36), Dec 25 (1), Dec 26 (30), Dec 27 (3), Dec 28 (0), Dec 29 (0), Dec 30 (0)
-- **Streak activity** · 359 contributions since joining GitHub. Current streak: 1 day. Longest streak: 8 days.
-- **Language shares** · TypeScript (73.5%), PLpgSQL (11.5%), JavaScript (9.1%), CSS (3.0%), Python (2.4%), Other languages (0.6%)
+- **Daily contributions (UTC)** · Dec 1 (0), Dec 2 (6), Dec 3 (0), Dec 4 (0), Dec 5 (0), Dec 6 (1), Dec 7 (0), Dec 8 (0), Dec 9 (2), Dec 10 (2), Dec 11 (0), Dec 12 (3), Dec 13 (0), Dec 14 (0), Dec 15 (23), Dec 16 (15), Dec 17 (1), Dec 18 (0), Dec 19 (0), Dec 20 (4), Dec 21 (6), Dec 22 (35), Dec 23 (28), Dec 24 (36), Dec 25 (1), Dec 26 (30), Dec 27 (3), Dec 28 (0), Dec 29 (0), Dec 30 (0), Dec 31 (105)
+- **Streak activity** · 516 contributions since joining GitHub. Current streak: 2 days. Longest streak: 8 days.
+- **Language shares** · TypeScript (72.7%), PLpgSQL (11.5%), JavaScript (10.1%), CSS (2.8%), Python (2.3%), Other languages (0.5%)
 
 [Live contribution calendar](https://github.com/Jeyep18)
 
